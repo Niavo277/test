@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Informations personnelles </title>
+    <link rel="stylesheet" href="metu css"
+</head>
+<body>
+    <nav>
+        <nav>mon profil</nav>
+        <nav>competance</nav>
+        <nav>Loisir</nav>
+    </nav>
+    
+    <h2> mon profil</h2>
+      <ul>
+        <u>NOM</u>:NAROVANJANAHARY
+        <U>PRENOM</U>:Manandratra Niavo oméqa 
+        <u>classe</u>:L1DA2I
+        <u>NUMÉRO MATRICULE</u>:246
+        <U> ADRESSE EMAIL</U>:Manandratra Niavo 
+        <u>LIEUX DE NAISSANCE</u>:Talata ampano
+        <u> HABUTE</u> :Ambodisavatoana 
+      </ul>
+    <h2>competancde</h2>
+        <ol>
+            <p>2016-2027:Diplôme CEPE</p>
+            <p>2019-2020:Diplôme BEPC</p>
+            <p>2024-2025:Diplôme BACC</p>
+            <p>2025-2026:Diplôme BACC</p>
+        </ol>
+             
+    <h2> Loisir</h2>     
+         <p>Dance</p>
+         <p>Regardé de Film</p>  
+</body>       
+</html> 
+       
+     
+body{
+    font-family :arial-sans-ser1T
+    background-color: #ff352bf0f2f5;
+}
+nav{
+    background-color:2c3e50 ;
+    panddinq :10px
+    marqin:0
+    padinq:0
+}
+
+nav nav{
+    Display:inlik-block
+    maqin:0pix
+    font- weight :bold
+    color: white 
+   
+}
+h2{
+    color: 2c3e50 
+   
+}
+
+
+ul{
+    liste-Style:none
+    background-color :white;
+    
+    
+}
+ul u{
+    color:2980b9
+    font- weight :bold
+    
+}
+
+ol{
+   background-color: white ;
+}
+ol p{
+    maqin:5pix
+    
+}
+p{
+    text-alqin :center
+    font-size :16pix
+}
+
+    
+
+
+    
+
+    
+
+
+
+
+    
+
+
+
+   
+    
+
+      
+ 
+    
+    
+
+
